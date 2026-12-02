@@ -3,7 +3,6 @@ export interface Project {
   name: string
   description: string
   image?: string
-  featured?: boolean
   tags: string[]
   liveUrl?: string
   githubUrl?: string
