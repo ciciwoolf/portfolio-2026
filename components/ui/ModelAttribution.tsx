@@ -15,14 +15,14 @@ export default function ModelAttribution() {
     <div className="relative inline-block">
       {/* Info Icon Button */}
       <button
-        className="group relative p-2 rounded-full bg-surface/80 backdrop-blur-sm border border-border hover:bg-surface hover:border-accent transition-all duration-200"
+        className="relative p-1 rounded-full text-foreground-muted hover:text-foreground transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         onMouseEnter={() => setIsOpen(true)}
         onMouseLeave={() => setIsOpen(false)}
         onClick={() => setIsOpen(!isOpen)}
         aria-label="3D Model Attribution"
       >
         <svg
-          className="w-5 h-5 text-foreground-secondary group-hover:text-accent transition-colors"
+          className="w-6 h-6"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
