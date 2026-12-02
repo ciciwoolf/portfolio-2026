@@ -34,12 +34,12 @@
   --foreground-muted: #A398AD;
   --foreground-on-accent: #1A1320;
   --border: #3A2E44;
-  --accent: #9FD8C9;
-  --accent-hover: #B8E4D8;
-  --accent-button: #9FD8C9;
-  --accent-button-hover: #B8E4D8;
-  --link: #9FD8C9;
-  --link-hover: #B8E4D8;
+  --accent: #7FCAD6; /* Logo teal hue (188°), lightened for text */
+  --accent-hover: #A6DCE4;
+  --accent-button: #7FCAD6;
+  --accent-button-hover: #A6DCE4;
+  --link: #7FCAD6;
+  --link-hover: #A6DCE4;
   --chat-header: #67e8f9; /* Light blue for chat header */
 }
 
