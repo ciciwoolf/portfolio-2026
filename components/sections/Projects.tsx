@@ -5,21 +5,9 @@ import { Project } from "@/lib/types";
 import projectsData from "@/content/projects.json";
 
 function ProjectEntry({ project }: { project: Project }) {
-  const mediaHeight = project.featured
-    ? "aspect-[4/3] md:aspect-[16/9]"
-    : "aspect-[4/3]";
-
   return (
-    <article
-      className={
-        project.featured
-          ? "space-y-3"
-          : "space-y-3 md:space-y-0 md:grid md:grid-cols-2 md:gap-10 md:items-center"
-      }
-    >
-      <div
-        className={`w-full ${mediaHeight} bg-surface overflow-hidden relative`}
-      >
+    <article className="space-y-3 md:space-y-0 md:grid md:grid-cols-2 md:gap-10 md:items-center">
+      <div className="w-full aspect-[4/3] bg-surface overflow-hidden relative">
         {project.video ? (
           <ArtVideo
             publicId={project.video.publicId}
@@ -30,11 +18,7 @@ function ProjectEntry({ project }: { project: Project }) {
             src={project.image}
             alt={project.name}
             fill
-            sizes={
-              project.featured
-                ? "(min-width: 768px) 1200px, 100vw"
-                : "(min-width: 768px) 560px, 100vw"
-            }
+            sizes="(min-width: 768px) 560px, 100vw"
             className="object-cover object-top"
             unoptimized={project.image.includes("cloudinary")}
           />
@@ -88,8 +72,6 @@ export default function Projects() {
         <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-left mb-12 text-foreground">
           Projects
         </h2>
-
-        {/* Listed in content order; the featured project gets the full-width image */}
         <div className="space-y-16">
           {projects.map((project) => (
             <ProjectEntry key={project.id} project={project} />
