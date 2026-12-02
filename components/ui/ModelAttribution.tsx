@@ -15,14 +15,14 @@ export default function ModelAttribution() {
     <div className="relative inline-block">
       {/* Info Icon Button */}
       <button
-        className="group relative p-2 rounded-full bg-surface/80 backdrop-blur-sm border border-border hover:bg-surface hover:border-accent transition-all duration-200"
+        className="relative p-1 rounded-full text-foreground-muted hover:text-foreground transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         onMouseEnter={() => setIsOpen(true)}
         onMouseLeave={() => setIsOpen(false)}
         onClick={() => setIsOpen(!isOpen)}
         aria-label="3D Model Attribution"
       >
         <svg
-          className="w-5 h-5 text-foreground-secondary group-hover:text-accent transition-colors"
+          className="w-6 h-6"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
@@ -38,7 +38,7 @@ export default function ModelAttribution() {
 
       {/* Tooltip */}
       {isOpen && (
-        <div className="absolute bottom-2 right-full mr-2 w-64 sm:w-72 z-50 animate-in fade-in slide-in-from-right-2 duration-200">
+        <div className="absolute bottom-2 right-full mr-2 w-64 sm:w-72 z-50">
           <div className="bg-surface border border-border rounded-lg shadow-lg p-4">
             <div className="text-sm text-foreground-secondary space-y-2">
               <p className="font-medium text-foreground">

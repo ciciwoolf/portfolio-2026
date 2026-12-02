@@ -2,12 +2,10 @@
 
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { PerspectiveCamera, OrbitControls } from '@react-three/drei';
-import { EffectComposer, Bloom } from '@react-three/postprocessing';
 import { Suspense, useRef, useState, type ReactNode } from 'react';
 import Model from './Model';
 import Lights from './Lights';
 import Particles from './Particles';
-import { useTheme } from '../theme/ThemeProvider';
 import { useViewport } from '@/lib/constants/viewports';
 
 function CameraController({
@@ -78,7 +76,6 @@ function FitToHeroContainer({
 
 export default function Scene() {
   const viewport = useViewport();
-  const { theme } = useTheme();
   const [modelHovered, setModelHovered] = useState(false);
 
   return (
@@ -108,13 +105,7 @@ export default function Scene() {
           >
             <Particles
               count={
-                viewport === 'mobile'
-                  ? 80
-                  : viewport === 'tablet'
-                    ? 120
-                    : viewport === 'laptop'
-                      ? 140
-                      : 140
+                viewport === 'mobile' ? 80 : viewport === 'tablet' ? 120 : 140
               }
             />
           </group>
@@ -149,14 +140,6 @@ export default function Scene() {
           </group>
         </FitToHeroContainer>
       </Suspense>
-      <EffectComposer>
-        <Bloom
-          intensity={theme === 'dark' ? 1.5 : 0.8}
-          luminanceThreshold={theme === 'dark' ? 0.2 : 0.4}
-          luminanceSmoothing={0.9}
-          radius={theme === 'dark' ? 0.8 : 0.6}
-        />
-      </EffectComposer>
     </Canvas>
   );
 }

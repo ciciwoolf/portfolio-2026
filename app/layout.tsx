@@ -1,15 +1,9 @@
 import type { Metadata } from "next";
-import { Nunito, Alegreya, Source_Sans_3 } from "next/font/google";
+import { Alegreya, Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 import siteConfig from "@/content/site-config.json";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import ChatWidgetWrapper from "@/components/chat/ChatWidgetWrapper";
-
-const nunito = Nunito({
-  subsets: ["latin"],
-  variable: "--font-nunito",
-  display: "swap",
-});
 
 const alegreya = Alegreya({
   subsets: ["latin"],
@@ -45,7 +39,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${nunito.variable} ${alegreya.variable} ${sourceSans.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${alegreya.variable} ${sourceSans.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
