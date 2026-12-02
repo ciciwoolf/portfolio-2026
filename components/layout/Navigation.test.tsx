@@ -17,7 +17,7 @@ describe('Navigation', () => {
 
   it('renders brand link', () => {
     render(<Navigation />)
-    expect(screen.getByText('Portfolio')).toBeInTheDocument()
+    expect(screen.getByText('Christine Woolf')).toBeInTheDocument()
   })
 
   it('renders all navigation links', () => {

@@ -2,10 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
-import Button from '@/components/ui/Button';
 import ModelAttribution from '@/components/ui/ModelAttribution';
 import siteConfig from '@/content/site-config.json';
-import { useTheme } from '@/components/theme/ThemeProvider';
 
 function SceneLoading() {
   return (
@@ -48,18 +46,14 @@ function useSceneSlot() {
 }
 
 export default function Hero() {
-  const { theme } = useTheme();
   const sceneSlot = useSceneSlot();
-  const scrollToWork = () => {
-    document.getElementById('work')?.scrollIntoView({ behavior: 'smooth' });
-  };
 
   return (
     <section
-      className="min-h-screen flex items-center bg-gradient-to-b from-background to-background-secondary pt-16 lg:pt-20 2xl:pt-24 relative"
+      className="min-h-screen flex items-center bg-background pt-16 lg:pt-20 2xl:pt-24 relative"
       style={{ touchAction: 'pan-y' }}
     >
-      {/* Desktop/Tablet: Full-width 3D Scene Background */}
+      {/* Desktop/Tablet: full-width canvas, with the room positioned beside the text */}
       {sceneSlot === 'desktop' && (
         <div className="hero-fade hidden md:block absolute inset-0 w-full h-full">
           <Scene />
@@ -71,46 +65,15 @@ export default function Hero() {
         {/* Desktop: Split layout, Mobile: Column */}
         <div className="flex flex-col md:grid md:grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Text Content */}
-          <div className="text-center lg:text-left px-6 sm:px-0 lg:pl-12 w-full pt-16 md:pt-0 md:pointer-fine:pointer-events-auto">
-            <h1
-              className="hero-enter text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-foreground"
-              style={
-                theme === 'light'
-                  ? {
-                      textShadow: '0 1px 0 rgba(255, 255, 255, 0.9), 0 2px 0 rgba(255, 255, 255, 0.7), 0 3px 0 rgba(255, 255, 255, 0.5), 0 4px 8px rgba(255, 255, 255, 0.3), 0 8px 16px rgba(255, 255, 255, 0.2)',
-                    }
-                  : undefined
-              }
-            >
-              {siteConfig.hero.greeting}{' '}
-              <span className="text-accent font-name">
-                {siteConfig.personal.name}
-              </span>
+          <div className="text-left px-6 sm:px-0 lg:pl-12 w-full pt-16 md:pt-0 md:pointer-fine:pointer-events-auto">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 text-foreground">
+              {siteConfig.personal.name}
             </h1>
 
-            <p
-              className="hero-enter hero-enter-delay-1 text-lg sm:text-xl md:text-2xl text-foreground-secondary mb-8"
-              style={
-                theme === 'light'
-                  ? {
-                      textShadow: '0 1px 0 rgba(255, 255, 255, 0.8), 0 2px 0 rgba(255, 255, 255, 0.6), 0 3px 0 rgba(255, 255, 255, 0.4), 0 4px 6px rgba(255, 255, 255, 0.2), 0 6px 12px rgba(255, 255, 255, 0.15)',
-                    }
-                  : undefined
-              }
-            >
+            <p className="text-lg sm:text-xl md:text-2xl text-foreground-secondary max-w-xl">
               {siteConfig.hero.subtitle}
             </p>
 
-            <div className="hero-enter hero-enter-delay-2">
-              <Button
-                onClick={scrollToWork}
-                variant="cta"
-                size="lg"
-                className="w-56 h-12 md:w-64 md:h-14 lg:text-xl 2xl:w-72 2xl:h-16 2xl:text-2xl"
-              >
-                {siteConfig.hero.ctaText}
-              </Button>
-            </div>
           </div>
 
           {/* Mobile: 3D Scene, Desktop: Spacer */}

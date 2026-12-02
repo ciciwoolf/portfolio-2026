@@ -3,6 +3,7 @@ export interface Project {
   name: string
   description: string
   image?: string
+  featured?: boolean
   tags: string[]
   liveUrl?: string
   githubUrl?: string
@@ -28,6 +29,7 @@ export interface Experience {
   current: boolean
   description?: string
   highlights?: string[]
+  awards?: string[]
   skills: string[]
 }
 
