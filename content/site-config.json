@@ -2,11 +2,11 @@
   "personal": {
     "name": "Christine Woolf",
     "title": "Senior Full Stack Engineer",
-    "tagline": "Senior engineer building mobile health apps in React Native. Also a painter and fiction writer in Minneapolis.",
+    "tagline": "Senior software engineer building web and mobile applications. Based in Minneapolis.",
     "email": "your.email@example.com"
   },
   "hero": {
-    "subtitle": "Senior engineer building mobile health apps in React Native. Also a painter and fiction writer in Minneapolis."
+    "subtitle": "Senior software engineer building web and mobile applications. Based in Minneapolis."
   },
   "infoContent": {
     "content": "Personalized using Blender's MCP server with Claude (cats, artwork, plants, flowers, and custom colors)."
