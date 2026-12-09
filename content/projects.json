@@ -17,12 +17,13 @@
   {
     "id": "1",
     "name": "The Art of Cici Woolf",
-    "description": "An app to display my artwork, built with Next.js, React.js, and Tailwind CSS.",
-    "image": "https://res.cloudinary.com/dmezw1zxr/image/upload/f_auto,q_auto,w_800/v1750430107/Screenshot_2025-06-19_at_11.12.03_AM_akcbnm.png",
+    "description": "A gallery of my paintings with a scroll-driven intro: the cards fan out and hang themselves on a wall. Built with Next.js and React, with artwork served from Contentful and Cloudinary at the right size for each screen.",
+    "image": "/projects/art-of-cici-woolf.jpg",
     "tags": [
       "Next.js",
       "React",
-      "Tailwind CSS"
+      "Contentful",
+      "Cloudinary"
     ],
     "liveUrl": "https://www.theartofciciwoolf.com",
     "githubUrl": ""
