@@ -3,7 +3,7 @@
     "id": "3",
     "name": "Port Wing Plein Air",
     "description": "A fast, mobile-first site for a plein air painting festival on Lake Superior. Volunteers update each year's festival in a CMS without touching code, and artists register and pay online.",
-    "image": "/projects/port-wing.jpg",
+    "image": "/projects/port-wing-plein-air.jpg",
     "tags": [
       "Astro",
       "TypeScript",
