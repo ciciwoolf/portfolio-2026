@@ -24,8 +24,7 @@ describe('Navigation', () => {
     render(<Navigation />)
     expect(screen.getByText('Work')).toBeInTheDocument()
     expect(screen.getByText('Skills')).toBeInTheDocument()
-    expect(screen.getByText('Blog')).toBeInTheDocument()
-    expect(screen.getByText('Resume')).toBeInTheDocument()
+    expect(screen.getByText('LinkedIn')).toBeInTheDocument()
   })
 
   it('renders mobile menu button', () => {
