@@ -16,16 +16,16 @@
   },
   {
     "id": "1",
-    "name": "The Art of Cici Woolf",
+    "name": "Art Website",
     "description": "A gallery of my paintings with a scroll-driven intro: the cards fan out and hang themselves on a wall. Built with Next.js and React, with artwork served from Contentful and Cloudinary at the right size for each screen.",
-    "image": "/projects/art-of-cici-woolf.jpg",
+    "image": "/projects/christine-woolf-paints.jpg",
     "tags": [
       "Next.js",
       "React",
       "Contentful",
       "Cloudinary"
     ],
-    "liveUrl": "https://www.theartofciciwoolf.com",
+    "liveUrl": "https://www.christinewoolfpaints.com",
     "githubUrl": ""
   },
   {
