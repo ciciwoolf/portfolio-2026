@@ -17,7 +17,10 @@ describe('Navigation', () => {
 
   it('renders brand link', () => {
     render(<Navigation />)
-    expect(screen.getByText('Christine Woolf')).toBeInTheDocument()
+    expect(
+      screen.getByRole('link', { name: 'Christine Woolf, home' }),
+    ).toHaveAttribute('href', '/');
+    expect(screen.queryByText('Christine Woolf')).not.toBeInTheDocument();
   })
 
   it('renders all navigation links', () => {

@@ -55,16 +55,15 @@ export default function Navigation() {
           {/* Brand */}
           <Link
             href="/"
-            className="flex items-center gap-2 lg:gap-3 text-sm lg:text-lg xl:text-xl 2xl:text-2xl font-bold text-foreground hover:text-accent transition-colors"
+            className="flex items-center hover:opacity-80 transition-opacity"
           >
             <Image
               src="/logo.png"
-              alt="Logo"
+              alt={`${siteConfig.navigation.brandName}, home`}
               width={48}
               height={48}
               className="rounded-sm w-8 h-8 lg:w-9 lg:h-9 xl:w-10 xl:h-10 2xl:w-12 2xl:h-12"
             />
-            {siteConfig.navigation.brandName}
           </Link>
 
           {/* Desktop Navigation */}

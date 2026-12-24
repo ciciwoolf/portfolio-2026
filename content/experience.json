@@ -14,7 +14,7 @@
       "Built the fitness tracker integration end to end: selected the wearable aggregator and wrote the ADR; signed-webhook ingestion credits rewards through the loyalty ledger in ~3.5 seconds",
       "Took authentication from demo-grade to production-ready on web and mobile, with verified identity linking across parent and child orgs and member identity derived server-side from the credential",
       "Reviewed nearly 300 pull requests in five months; onboarded a principal engineer and handed off mobile build and release ownership",
-      "Prior project, a rewards app for a Fortune 500 health client: owned a complex eligibility feature end to end three months after joining. It was scoped as minor UI work; I delivered it full stack, through the backend and business logic, against a hard year-end deadline"
+      "Prior project, a rewards app for a Fortune 500 health client: owned a complex eligibility feature end to end three months after joining. Scoped as minor UI work; delivered full stack, through the backend and business logic, against a hard year-end deadline"
     ],
     "awards": [
       "Rookie of the Year 2026",
